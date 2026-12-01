@@ -71,8 +71,8 @@ Un gioco di **geolocalizzazione** che si gioca direttamente nel browser: scopri 
 </table>
 
 <div align="center">
-  <a href="https://github.com/emmesaux/UnisaPlus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=emmesaux&repo=UnisaPlus&hide_border=true&bg_color=0D1117&title_color=FF5B2E&icon_color=FF2E88&text_color=C9D1D9" alt="UnisaPlus" /></a>
-  <a href="https://github.com/emmesaux/OpenMguesser"><img src="https://github-readme-stats.vercel.app/api/pin/?username=emmesaux&repo=OpenMguesser&hide_border=true&bg_color=0D1117&title_color=FF5B2E&icon_color=FF2E88&text_color=C9D1D9" alt="OpenMguesser" /></a>
+  <a href="https://github.com/emmesaux/UnisaPlus"><img src="./assets/project-unisaplus.svg" alt="UnisaPlus" /></a>
+  <a href="https://github.com/emmesaux/OpenMguesser"><img src="./assets/project-openmguesser.svg" alt="OpenMguesser" /></a>
 </div>
 
 > ⭐ Se ti piacciono, una stella sulla repo mi fa molto piacere. Idee e contributi sono benvenuti!
@@ -102,12 +102,8 @@ Un gioco di **geolocalizzazione** che si gioca direttamente nel browser: scopri 
 ## 📈 Attività GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=emmesaux&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF5B2E&icon_color=FF2E88&text_color=C9D1D9" alt="Statistiche GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmesaux&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF5B2E&text_color=C9D1D9" alt="Linguaggi più usati" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=emmesaux&hide_border=true&background=0D1117&ring=FF5B2E&fire=FF2E88&currStreakLabel=FF8A5B&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Streak" />
+  <img height="170" src="./assets/github-stats.svg" alt="Contributi GitHub e streak" />
+  <img height="170" src="./assets/top-languages.svg" alt="Linguaggi più usati" />
 </div>
 
 <br/>
