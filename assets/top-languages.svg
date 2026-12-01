@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="170" viewBox="0 0 495 170">
+<rect width="495" height="170" rx="8" fill="#0D1117"/>
+<text x="20" y="30" fill="#FF5B2E" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">Linguaggi più usati</text>
+<text x="20" y="67" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Dart</text>
+<rect x="140" y="55" width="260" height="10" rx="5" fill="#21262D"/>
+<rect x="140" y="55" width="185.09" height="10" rx="5" fill="#00B4AB"/>
+<text x="475" y="67" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">71.2%</text>
+<text x="20" y="89" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">JavaScript</text>
+<rect x="140" y="77" width="260" height="10" rx="5" fill="#21262D"/>
+<rect x="140" y="77" width="21.28" height="10" rx="5" fill="#f1e05a"/>
+<text x="475" y="89" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">8.2%</text>
+<text x="20" y="111" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">C</text>
+<rect x="140" y="99" width="260" height="10" rx="5" fill="#21262D"/>
+<rect x="140" y="99" width="19.19" height="10" rx="5" fill="#555555"/>
+<text x="475" y="111" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">7.4%</text>
+<text x="20" y="133" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">HTML</text>
+<rect x="140" y="121" width="260" height="10" rx="5" fill="#21262D"/>
+<rect x="140" y="121" width="10.16" height="10" rx="5" fill="#e34c26"/>
+<text x="475" y="133" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">3.9%</text>
+<text x="20" y="155" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">C++</text>
+<rect x="140" y="143" width="260" height="10" rx="5" fill="#21262D"/>
+<rect x="140" y="143" width="6.92" height="10" rx="5" fill="#f34b7d"/>
+<text x="475" y="155" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">2.7%</text>
+</svg>

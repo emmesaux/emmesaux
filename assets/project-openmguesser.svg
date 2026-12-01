@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="140" viewBox="0 0 495 140">
+<rect width="495" height="140" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="20" y="38" fill="#58A6FF" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">OpenMguesser</text>
+<text x="20" y="68" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Progetto open source</text>
+<circle cx="25" cy="106" r="5" fill="#f1e05a"/>
+<text x="38" y="111" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
+<text x="475" y="111" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">Stars: 0</text>
+</svg>
