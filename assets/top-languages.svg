@@ -3,22 +3,22 @@
 <text x="20" y="30" fill="#FF5B2E" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">Linguaggi più usati</text>
 <text x="20" y="67" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Dart</text>
 <rect x="140" y="55" width="260" height="10" rx="5" fill="#21262D"/>
-<rect x="140" y="55" width="183.63" height="10" rx="5" fill="#00B4AB"/>
-<text x="475" y="67" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">70.6%</text>
+<rect x="140" y="55" width="186.39" height="10" rx="5" fill="#00B4AB"/>
+<text x="475" y="67" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">71.7%</text>
 <text x="20" y="89" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">JavaScript</text>
 <rect x="140" y="77" width="260" height="10" rx="5" fill="#21262D"/>
-<rect x="140" y="77" width="20.62" height="10" rx="5" fill="#f1e05a"/>
-<text x="475" y="89" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">7.9%</text>
+<rect x="140" y="77" width="19.88" height="10" rx="5" fill="#f1e05a"/>
+<text x="475" y="89" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">7.6%</text>
 <text x="20" y="111" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">C</text>
 <rect x="140" y="99" width="260" height="10" rx="5" fill="#21262D"/>
-<rect x="140" y="99" width="18.59" height="10" rx="5" fill="#555555"/>
-<text x="475" y="111" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">7.2%</text>
+<rect x="140" y="99" width="17.92" height="10" rx="5" fill="#555555"/>
+<text x="475" y="111" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">6.9%</text>
 <text x="20" y="133" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">HTML</text>
 <rect x="140" y="121" width="260" height="10" rx="5" fill="#21262D"/>
-<rect x="140" y="121" width="9.84" height="10" rx="5" fill="#e34c26"/>
-<text x="475" y="133" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">3.8%</text>
+<rect x="140" y="121" width="9.49" height="10" rx="5" fill="#e34c26"/>
+<text x="475" y="133" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">3.6%</text>
 <text x="20" y="155" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Python</text>
 <rect x="140" y="143" width="260" height="10" rx="5" fill="#21262D"/>
-<rect x="140" y="143" width="6.97" height="10" rx="5" fill="#3572A5"/>
-<text x="475" y="155" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">2.7%</text>
+<rect x="140" y="143" width="6.72" height="10" rx="5" fill="#3572A5"/>
+<text x="475" y="155" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="12">2.6%</text>
 </svg>
