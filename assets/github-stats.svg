@@ -3,7 +3,7 @@
 <text x="82" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">96</text>
 <text x="82" y="116" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="12">Contributions in 2026</text>
 <path d="M165 20v130" stroke="#30363D"/>
-<text x="247" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">1</text>
+<text x="247" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">0</text>
 <text x="247" y="116" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="12">Current streak</text>
 <path d="M330 20v130" stroke="#30363D"/>
 <text x="412" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">4</text>
